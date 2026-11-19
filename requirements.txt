@@ -1,0 +1,14 @@
+# handoff-lab 依赖
+# 已装：numpy opencv-python pyyaml
+numpy
+opencv-python
+pyyaml
+
+# 感知层（训练基线时启用，torch 建议 CPU 版）
+# ultralytics
+
+# 真机层（硬件到位后启用）
+# pymycobot
+
+# 语音层（指令层启用时安装）
+# sherpa-onnx

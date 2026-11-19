@@ -1,0 +1,50 @@
+# 器械清单：物理属性标注用于失败模式研究
+# thin/smooth 标记来自 ICRA 2026《Give me scissors》的实测失败分析：
+# 薄而光滑、置于平面的器械抓取最难（手术刀/剪刀/止血钳失败最多，镊子 100% 成功）
+instruments:
+  - id: scalpel
+    name_cn: 手术刀
+    thin: true
+    smooth: true
+    length_mm: 150
+    grasp_zone: [0.30, 0.55]   # 沿长轴可抓区间（0=柄端，1=尖端），避开刀尖
+    sim_grasp_prob: 0.867      # 论文实测 13/15
+  - id: forceps
+    name_cn: 镊子
+    thin: false
+    smooth: false
+    length_mm: 160
+    grasp_zone: [0.35, 0.60]
+    sim_grasp_prob: 1.0        # 论文实测 15/15
+  - id: scissors
+    name_cn: 组织剪
+    thin: true
+    smooth: true
+    length_mm: 165
+    grasp_zone: [0.25, 0.50]
+    sim_grasp_prob: 0.857      # 论文实测 12/14
+  - id: hemostat
+    name_cn: 止血钳
+    thin: true
+    smooth: true
+    length_mm: 160
+    grasp_zone: [0.25, 0.50]
+    sim_grasp_prob: 0.786      # 论文实测 11/14（最难抓）
+  - id: needle_holder
+    name_cn: 持针器
+    thin: false
+    smooth: true
+    length_mm: 170
+    grasp_zone: [0.30, 0.55]
+    sim_grasp_prob: 0.85       # 论文无数据，按剪刀-止血钳之间估计
+
+delivery:
+  # 交付位（桌面坐标 mm，标定后按台架实际修改）
+  x_mm: 280.0
+  y_mm: 60.0
+  z_mm: 80.0
+
+sim:
+  delivery_prob: 0.97          # 论文中递送环节 13/13、12/12、10/11 ≈ 97%
+  lift_slip_prob: 0.03         # 抬起后滑脱（论文未单列，保守设 3%）
+  recovery_decay: 0.95         # 每多一次尝试，成功率乘此系数（扰动引入额外不确定性）
