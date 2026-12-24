@@ -1,0 +1,533 @@
+{
+  "config": {
+    "trials_per_instrument": 30,
+    "n_instruments": 5,
+    "n_trials_per_seed": 150,
+    "seeds": [
+      1,
+      7,
+      13,
+      42,
+      101,
+      2026,
+      777,
+      31415,
+      2718,
+      99991
+    ]
+  },
+  "aggregate": {
+    "first_success_rate": {
+      "mean": 0.8266666666666665,
+      "sd": 0.01777777777777779,
+      "min": 0.8066666666666666,
+      "max": 0.8666666666666667
+    },
+    "recovery_success_rate": {
+      "mean": 0.9854111405835544,
+      "sd": 0.030813154011010823,
+      "min": 0.9230769230769231,
+      "max": 1.0
+    },
+    "final_success_rate": {
+      "mean": 0.9973333333333333,
+      "sd": 0.005621826951410442,
+      "min": 0.9866666666666667,
+      "max": 1.0
+    },
+    "mean_attempts": {
+      "mean": 1.222,
+      "sd": 0.036521598547898056,
+      "min": 1.16,
+      "max": 1.2733333333333334
+    },
+    "mean_time_s": {
+      "mean": 4.3526,
+      "sd": 0.08015629793575456,
+      "min": 4.238666666666666,
+      "max": 4.499333333333333
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 1,
+      "metrics": {
+        "n": 150,
+        "first_success_rate": 0.82,
+        "recovery_success_rate": 1.0,
+        "final_success_rate": 1.0,
+        "mean_attempts": 1.2066666666666668,
+        "mean_time_s": 4.326
+      },
+      "per_instrument": {
+        "scalpel": {
+          "n": 30,
+          "first": 25,
+          "final": 30,
+          "first_success_rate": 0.8333333333333334,
+          "final_success_rate": 1.0
+        },
+        "forceps": {
+          "n": 30,
+          "first": 26,
+          "final": 30,
+          "first_success_rate": 0.8666666666666667,
+          "final_success_rate": 1.0
+        },
+        "scissors": {
+          "n": 30,
+          "first": 26,
+          "final": 30,
+          "first_success_rate": 0.8666666666666667,
+          "final_success_rate": 1.0
+        },
+        "hemostat": {
+          "n": 30,
+          "first": 23,
+          "final": 30,
+          "first_success_rate": 0.7666666666666667,
+          "final_success_rate": 1.0
+        },
+        "needle_holder": {
+          "n": 30,
+          "first": 23,
+          "final": 30,
+          "first_success_rate": 0.7666666666666667,
+          "final_success_rate": 1.0
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "metrics": {
+        "n": 150,
+        "first_success_rate": 0.8266666666666667,
+        "recovery_success_rate": 0.9230769230769231,
+        "final_success_rate": 0.9866666666666667,
+        "mean_attempts": 1.2333333333333334,
+        "mean_time_s": 4.316666666666666
+      },
+      "per_instrument": {
+        "scalpel": {
+          "n": 30,
+          "first": 21,
+          "final": 30,
+          "first_success_rate": 0.7,
+          "final_success_rate": 1.0
+        },
+        "forceps": {
+          "n": 30,
+          "first": 29,
+          "final": 30,
+          "first_success_rate": 0.9666666666666667,
+          "final_success_rate": 1.0
+        },
+        "scissors": {
+          "n": 30,
+          "first": 25,
+          "final": 30,
+          "first_success_rate": 0.8333333333333334,
+          "final_success_rate": 1.0
+        },
+        "hemostat": {
+          "n": 30,
+          "first": 23,
+          "final": 28,
+          "first_success_rate": 0.7666666666666667,
+          "final_success_rate": 0.9333333333333333
+        },
+        "needle_holder": {
+          "n": 30,
+          "first": 26,
+          "final": 30,
+          "first_success_rate": 0.8666666666666667,
+          "final_success_rate": 1.0
+        }
+      }
+    },
+    {
+      "seed": 13,
+      "metrics": {
+        "n": 150,
+        "first_success_rate": 0.8133333333333334,
+        "recovery_success_rate": 1.0,
+        "final_success_rate": 1.0,
+        "mean_attempts": 1.2733333333333334,
+        "mean_time_s": 4.499333333333333
+      },
+      "per_instrument": {
+        "scalpel": {
+          "n": 30,
+          "first": 24,
+          "final": 30,
+          "first_success_rate": 0.8,
+          "final_success_rate": 1.0
+        },
+        "forceps": {
+          "n": 30,
+          "first": 29,
+          "final": 30,
+          "first_success_rate": 0.9666666666666667,
+          "final_success_rate": 1.0
+        },
+        "scissors": {
+          "n": 30,
+          "first": 24,
+          "final": 30,
+          "first_success_rate": 0.8,
+          "final_success_rate": 1.0
+        },
+        "hemostat": {
+          "n": 30,
+          "first": 19,
+          "final": 30,
+          "first_success_rate": 0.6333333333333333,
+          "final_success_rate": 1.0
+        },
+        "needle_holder": {
+          "n": 30,
+          "first": 26,
+          "final": 30,
+          "first_success_rate": 0.8666666666666667,
+          "final_success_rate": 1.0
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "metrics": {
+        "n": 150,
+        "first_success_rate": 0.8666666666666667,
+        "recovery_success_rate": 1.0,
+        "final_success_rate": 1.0,
+        "mean_attempts": 1.16,
+        "mean_time_s": 4.238666666666666
+      },
+      "per_instrument": {
+        "scalpel": {
+          "n": 30,
+          "first": 29,
+          "final": 30,
+          "first_success_rate": 0.9666666666666667,
+          "final_success_rate": 1.0
+        },
+        "forceps": {
+          "n": 30,
+          "first": 30,
+          "final": 30,
+          "first_success_rate": 1.0,
+          "final_success_rate": 1.0
+        },
+        "scissors": {
+          "n": 30,
+          "first": 25,
+          "final": 30,
+          "first_success_rate": 0.8333333333333334,
+          "final_success_rate": 1.0
+        },
+        "hemostat": {
+          "n": 30,
+          "first": 24,
+          "final": 30,
+          "first_success_rate": 0.8,
+          "final_success_rate": 1.0
+        },
+        "needle_holder": {
+          "n": 30,
+          "first": 22,
+          "final": 30,
+          "first_success_rate": 0.7333333333333333,
+          "final_success_rate": 1.0
+        }
+      }
+    },
+    {
+      "seed": 101,
+      "metrics": {
+        "n": 150,
+        "first_success_rate": 0.8133333333333334,
+        "recovery_success_rate": 1.0,
+        "final_success_rate": 1.0,
+        "mean_attempts": 1.2466666666666666,
+        "mean_time_s": 4.408666666666666
+      },
+      "per_instrument": {
+        "scalpel": {
+          "n": 30,
+          "first": 23,
+          "final": 30,
+          "first_success_rate": 0.7666666666666667,
+          "final_success_rate": 1.0
+        },
+        "forceps": {
+          "n": 30,
+          "first": 29,
+          "final": 30,
+          "first_success_rate": 0.9666666666666667,
+          "final_success_rate": 1.0
+        },
+        "scissors": {
+          "n": 30,
+          "first": 23,
+          "final": 30,
+          "first_success_rate": 0.7666666666666667,
+          "final_success_rate": 1.0
+        },
+        "hemostat": {
+          "n": 30,
+          "first": 24,
+          "final": 30,
+          "first_success_rate": 0.8,
+          "final_success_rate": 1.0
+        },
+        "needle_holder": {
+          "n": 30,
+          "first": 23,
+          "final": 30,
+          "first_success_rate": 0.7666666666666667,
+          "final_success_rate": 1.0
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "metrics": {
+        "n": 150,
+        "first_success_rate": 0.8266666666666667,
+        "recovery_success_rate": 1.0,
+        "final_success_rate": 1.0,
+        "mean_attempts": 1.1933333333333334,
+        "mean_time_s": 4.274
+      },
+      "per_instrument": {
+        "scalpel": {
+          "n": 30,
+          "first": 25,
+          "final": 30,
+          "first_success_rate": 0.8333333333333334,
+          "final_success_rate": 1.0
+        },
+        "forceps": {
+          "n": 30,
+          "first": 29,
+          "final": 30,
+          "first_success_rate": 0.9666666666666667,
+          "final_success_rate": 1.0
+        },
+        "scissors": {
+          "n": 30,
+          "first": 21,
+          "final": 30,
+          "first_success_rate": 0.7,
+          "final_success_rate": 1.0
+        },
+        "hemostat": {
+          "n": 30,
+          "first": 22,
+          "final": 30,
+          "first_success_rate": 0.7333333333333333,
+          "final_success_rate": 1.0
+        },
+        "needle_holder": {
+          "n": 30,
+          "first": 27,
+          "final": 30,
+          "first_success_rate": 0.9,
+          "final_success_rate": 1.0
+        }
+      }
+    },
+    {
+      "seed": 777,
+      "metrics": {
+        "n": 150,
+        "first_success_rate": 0.82,
+        "recovery_success_rate": 1.0,
+        "final_success_rate": 1.0,
+        "mean_attempts": 1.1933333333333334,
+        "mean_time_s": 4.332666666666666
+      },
+      "per_instrument": {
+        "scalpel": {
+          "n": 30,
+          "first": 24,
+          "final": 30,
+          "first_success_rate": 0.8,
+          "final_success_rate": 1.0
+        },
+        "forceps": {
+          "n": 30,
+          "first": 27,
+          "final": 30,
+          "first_success_rate": 0.9,
+          "final_success_rate": 1.0
+        },
+        "scissors": {
+          "n": 30,
+          "first": 28,
+          "final": 30,
+          "first_success_rate": 0.9333333333333333,
+          "final_success_rate": 1.0
+        },
+        "hemostat": {
+          "n": 30,
+          "first": 22,
+          "final": 30,
+          "first_success_rate": 0.7333333333333333,
+          "final_success_rate": 1.0
+        },
+        "needle_holder": {
+          "n": 30,
+          "first": 22,
+          "final": 30,
+          "first_success_rate": 0.7333333333333333,
+          "final_success_rate": 1.0
+        }
+      }
+    },
+    {
+      "seed": 31415,
+      "metrics": {
+        "n": 150,
+        "first_success_rate": 0.8066666666666666,
+        "recovery_success_rate": 0.9310344827586207,
+        "final_success_rate": 0.9866666666666667,
+        "mean_attempts": 1.26,
+        "mean_time_s": 4.41
+      },
+      "per_instrument": {
+        "scalpel": {
+          "n": 30,
+          "first": 21,
+          "final": 29,
+          "first_success_rate": 0.7,
+          "final_success_rate": 0.9666666666666667
+        },
+        "forceps": {
+          "n": 30,
+          "first": 28,
+          "final": 30,
+          "first_success_rate": 0.9333333333333333,
+          "final_success_rate": 1.0
+        },
+        "scissors": {
+          "n": 30,
+          "first": 22,
+          "final": 30,
+          "first_success_rate": 0.7333333333333333,
+          "final_success_rate": 1.0
+        },
+        "hemostat": {
+          "n": 30,
+          "first": 24,
+          "final": 29,
+          "first_success_rate": 0.8,
+          "final_success_rate": 0.9666666666666667
+        },
+        "needle_holder": {
+          "n": 30,
+          "first": 26,
+          "final": 30,
+          "first_success_rate": 0.8666666666666667,
+          "final_success_rate": 1.0
+        }
+      }
+    },
+    {
+      "seed": 2718,
+      "metrics": {
+        "n": 150,
+        "first_success_rate": 0.8266666666666667,
+        "recovery_success_rate": 1.0,
+        "final_success_rate": 1.0,
+        "mean_attempts": 1.2533333333333334,
+        "mean_time_s": 4.424
+      },
+      "per_instrument": {
+        "scalpel": {
+          "n": 30,
+          "first": 27,
+          "final": 30,
+          "first_success_rate": 0.9,
+          "final_success_rate": 1.0
+        },
+        "forceps": {
+          "n": 30,
+          "first": 29,
+          "final": 30,
+          "first_success_rate": 0.9666666666666667,
+          "final_success_rate": 1.0
+        },
+        "scissors": {
+          "n": 30,
+          "first": 26,
+          "final": 30,
+          "first_success_rate": 0.8666666666666667,
+          "final_success_rate": 1.0
+        },
+        "hemostat": {
+          "n": 30,
+          "first": 20,
+          "final": 30,
+          "first_success_rate": 0.6666666666666666,
+          "final_success_rate": 1.0
+        },
+        "needle_holder": {
+          "n": 30,
+          "first": 22,
+          "final": 30,
+          "first_success_rate": 0.7333333333333333,
+          "final_success_rate": 1.0
+        }
+      }
+    },
+    {
+      "seed": 99991,
+      "metrics": {
+        "n": 150,
+        "first_success_rate": 0.8466666666666667,
+        "recovery_success_rate": 1.0,
+        "final_success_rate": 1.0,
+        "mean_attempts": 1.2,
+        "mean_time_s": 4.296
+      },
+      "per_instrument": {
+        "scalpel": {
+          "n": 30,
+          "first": 24,
+          "final": 30,
+          "first_success_rate": 0.8,
+          "final_success_rate": 1.0
+        },
+        "forceps": {
+          "n": 30,
+          "first": 30,
+          "final": 30,
+          "first_success_rate": 1.0,
+          "final_success_rate": 1.0
+        },
+        "scissors": {
+          "n": 30,
+          "first": 26,
+          "final": 30,
+          "first_success_rate": 0.8666666666666667,
+          "final_success_rate": 1.0
+        },
+        "hemostat": {
+          "n": 30,
+          "first": 23,
+          "final": 30,
+          "first_success_rate": 0.7666666666666667,
+          "final_success_rate": 1.0
+        },
+        "needle_holder": {
+          "n": 30,
+          "first": 24,
+          "final": 30,
+          "first_success_rate": 0.8,
+          "final_success_rate": 1.0
+        }
+      }
+    }
+  ]
+}
